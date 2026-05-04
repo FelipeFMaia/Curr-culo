@@ -1,463 +1,586 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Felipe Freitas Maia - Portfólio</title>
-  <meta name="description" content="Portfólio de Felipe Freitas Maia - Engenharia de Computação USP">
-  <meta name="keywords" content="Felipe Maia, USP, Engenharia de Computação, IA, Visão Computacional">
 
+  <title>Felipe Freitas Maia - Portfólio</title>
+  <meta name="description" content="Portfólio de Felipe Freitas Maia - Engenharia de Computação USP São Carlos">
+  <meta name="keywords" content="Felipe Maia, USP, ICMC, EESC, veículos autônomos, visão computacional, LiDAR">
+
+  <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
+  <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="vendor/aos/aos.css" rel="stylesheet">
+  <link href="vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
-  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Main CSS File -->
+  <link href="css/main.css" rel="stylesheet">
 
 </head>
 
 <body class="index-page">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+  <header id="header" class="header dark-background d-flex flex-column">
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto">
-        <h1 class="sitename">Felipe Maia</h1>
-      </a>
+    <i class="header-toggle d-xl-none bi bi-list"></i>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero" class="active">Início</a></li>
-          <li><a href="#about">Sobre mim</a></li>
-          <li><a href="#resume">Currículo</a></li>
-          <li><a href="#portfolio">Projetos</a></li>
-          <li><a href="#contact">Contato</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-      <a class="btn-getstarted" href="#contact">Fale Comigo</a>
-
+    <div class="profile-img">
+      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
     </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">Felipe Maia</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <a href="https://github.com/FelipeFMaia" target="_blank" class="github"><i class="bi bi-github"></i></a>
+      <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:felipefmaia@usp.br" class="email"><i class="bi bi-envelope-fill"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i> Início</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> Sobre</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Currículo</a></li>
+        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Projetos</a></li>
+        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Áreas</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contato</a></li>
+      </ul>
+    </nav>
+
   </header>
 
   <main class="main">
 
+    <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <img src="assets/img/profile/profile-bg-5.webp" alt="" data-aos="fade-in">
+      <img src="assets/img/hero-bg.jpg" alt="">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container" data-aos="zoom-out">
         <div class="row justify-content-center">
-          <div class="col-lg-8 text-center">
-            <h2>Olá, sou o Felipe Freitas Maia</h2>
-            <p>Eu sou <span class="typed" data-typed-items="Engenheiro de Computação, Pesquisador em IA, Desenvolvedor C++/Python"></span><span class="typed-cursor" aria-hidden="true"></span></p>
-            <div class="social-links">
-              <a href="https://github.com/felipe-freitas-maia" target="_blank"><i class="bi bi-github"></i></a>
-              <a href="https://linkedin.com/in/felipe-freitas-maia" target="_blank"><i class="bi bi-linkedin"></i></a>
-            </div>
+          <div class="col-lg-9">
+            <h2>Felipe Freitas Maia</h2>
+            <p>Sou estudante de <span class="typed" data-typed-items="Engenharia de Computação, Pesquisa em IA, Visão Computacional, Veículos Autônomos">Engenharia de Computação</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
           </div>
         </div>
       </div>
 
-    </section><section id="about" class="about section">
+    </section><!-- /Hero Section -->
 
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Sobre mim</span>
-        <h2>Sobre mim</h2>
-        <p>Combinando uma forte base técnica com pesquisa de ponta para resolver problemas complexos na fronteira entre hardware e software.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-5">
-          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="150">
-            <div class="profile-card">
-              <div class="profile-header">
-                <div class="profile-avatar">
-                  <img src="assets/img/profile/profile-square-3.webp" class="img-fluid" alt="Felipe Maia">
-                  <div class="status-indicator"></div>
-                </div>
-                <h3>Felipe Freitas Maia</h3>
-                <span class="role">Estudante de Engenharia de Computação</span>
-                <div class="rating">
-                  <i class="bi bi-star-fill"></i>
-                  <i class="bi bi-star-fill"></i>
-                  <i class="bi bi-star-fill"></i>
-                  <i class="bi bi-star-fill"></i>
-                  <i class="bi bi-star-fill"></i>
-                  <span>Média 8.9/10</span>
-                </div>
-              </div>
-
-              <div class="profile-actions">
-                <a href="#contact" class="btn-primary"><i class="bi bi-envelope"></i> Contato</a>
-              </div>
-
-              <div class="social-connect">
-                <a href="https://linkedin.com/in/felipe-freitas-maia" target="_blank"><i class="bi bi-linkedin"></i></a>
-                <a href="https://github.com/felipe-freitas-maia" target="_blank"><i class="bi bi-github"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-8" data-aos="fade-left" data-aos-delay="200">
-            <div class="content-wrapper">
-              <div class="bio-section">
-                <div class="section-tag">Resumo Técnico</div>
-                <h2>Construindo o futuro com IA e Visão Computacional</h2>
-                <p>Sou estudante de Engenharia de Computação (USP - ICMC/EESC) e Técnico em Eletromecânica. Tenho uma base técnica muito forte, focado em desenvolver soluções eficientes que integram conceitos avançados de software e hardware.</p>
-                <p>Minha área de maior interesse e atuação atual envolve Pesquisa em Inteligência Artificial, Visão Computacional, Aprendizado por Reforço (RL) e Sistemas de Percepção (Multimodal) aplicados a Veículos Autônomos.</p>
-              </div>
-
-              <div class="details-grid">
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="250">
-                  <i class="bi bi-mortarboard"></i>
-                  <div class="detail-content">
-                    <span>Graduação</span>
-                    <strong>USP (São Carlos)</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="300">
-                  <i class="bi bi-geo-alt"></i>
-                  <div class="detail-content">
-                    <span>Localização</span>
-                    <strong>São Carlos, SP</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="100">
-                  <i class="bi bi-envelope"></i>
-                  <div class="detail-content">
-                    <span>Email</span>
-                    <strong>felipe.maia@usp.br</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="200">
-                  <i class="bi bi-people"></i>
-                  <div class="detail-content">
-                    <span>Organização</span>
-                    <strong>Corvus AI (Presidente)</strong>
-                  </div>
-                </div>
-              </div>
-
-              <div class="skills-showcase" data-aos="fade-up" data-aos-delay="250">
-                <div class="section-tag">Hard Skills</div>
-                <h3>Proficiência Técnica</h3>
-
-                <div class="skills-list skills-animation">
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">Python & C++</span>
-                      <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">Visão Computacional (YOLO, Depth Pro, Segmentação)</span>
-                      <span class="skill-percent">85%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">CARLA Simulator & ROS 2</span>
-                      <span class="skill-percent">80%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">Web & Mobile (HTML, CSS, Dart, Flutter)</span>
-                      <span class="skill-percent">75%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </section><section id="resume" class="resume section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Currículo</span>
-        <h2>Trajetória Acadêmica e Profissional</h2>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-5">
-          <div class="col-lg-6">
-            <div class="experience-section">
-              <div class="section-header" data-aos="fade-right" data-aos-delay="200">
-                <div class="header-content">
-                  <span class="section-badge">Experiência</span>
-                  <h2>Atuação em Projetos</h2>
-                </div>
-              </div>
-
-              <div class="experience-cards">
-                <div class="exp-card featured" data-aos="zoom-in" data-aos-delay="300">
-                  <div class="card-header">
-                    <div class="company-logo">
-                      <i class="bi bi-robot"></i>
-                    </div>
-                    <div class="period-badge">Atual</div>
-                  </div>
-                  <div class="card-body">
-                    <h3>Presidente e Desenvolvedor Líder</h3>
-                    <p class="company-name">Corvus AI (Grupo de Extensão USP)</p>
-                    <p class="description">Liderança técnica e gestão de projetos práticos de IA. Desenvolvimento de agentes baseados em aprendizado de máquina, IA para xadrez (MCTS/Neural Networks) e criação de MVPs focados em visão computacional, como detectores de imagens geradas por IA.</p>
-                    <div class="skills-tags">
-                      <span class="skill-tag">Liderança</span>
-                      <span class="skill-tag">Python</span>
-                      <span class="skill-tag">Redes Neurais</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="exp-card" data-aos="zoom-in" data-aos-delay="350">
-                  <div class="card-header">
-                    <div class="company-logo">
-                      <i class="bi bi-car-front"></i>
-                    </div>
-                    <div class="period-badge">Atual</div>
-                  </div>
-                  <div class="card-body">
-                    <h3>Pesquisador (Iniciação Científica)</h3>
-                    <p class="company-name">ICMC USP - Prof. Fernando Osório</p>
-                    <p class="description">Pesquisa em Visão Computacional aplicada a Veículos Autônomos. Estudo de estimativa de profundidade, segmentação semântica e integração de sensores virtuais (LiDAR) usando o Simulador CARLA e ROS 2.</p>
-                    <div class="skills-tags">
-                      <span class="skill-tag">Computer Vision</span>
-                      <span class="skill-tag">CARLA</span>
-                      <span class="skill-tag">ROS 2</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="education-section">
-              <div class="section-header" data-aos="fade-left" data-aos-delay="200">
-                <div class="header-content">
-                  <span class="section-badge">Formação</span>
-                  <h2>Histórico Educacional</h2>
-                </div>
-              </div>
-
-              <div class="education-timeline" data-aos="fade-left" data-aos-delay="300">
-                <div class="timeline-track">
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <i class="bi bi-mortarboard-fill"></i>
-                    </div>
-                    <div class="timeline-content">
-                      <div class="education-meta">
-                        <span class="year-range">Em andamento</span>
-                        <span class="degree-level">Bacharelado</span>
-                      </div>
-                      <h4>Engenharia de Computação</h4>
-                      <p class="institution">Universidade de São Paulo (USP - ICMC / EESC)</p>
-                      <p class="description">Formação de excelência focada em software e hardware. Atuação destacada com média global de 8.9, ranqueado entre os melhores alunos da turma. Monitor da disciplina de Introdução à Ciência de Computação.</p>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <i class="bi bi-tools"></i>
-                    </div>
-                    <div class="timeline-content">
-                      <div class="education-meta">
-                        <span class="year-range">Concluído</span>
-                        <span class="degree-level">Ensino Técnico</span>
-                      </div>
-                      <h4>Técnico em Eletromecânica</h4>
-                      <p class="institution">Instituto Federal do Espírito Santo (IFES)</p>
-                      <p class="description">Forte embasamento técnico multidisciplinar unindo conceitos de mecânica, elétrica e eletrônica aplicados à indústria.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </section><section id="portfolio" class="portfolio section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Projetos</span>
-        <h2>Meus Projetos Recentes</h2>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        
-        <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
-          
-          <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-creative">
-            <div class="portfolio-card">
-              <div class="portfolio-image-container" style="background:#1c1c1c; display:flex; align-items:center; justify-content:center;">
-                <i class="bi bi-car-front" style="font-size: 5rem; color: #ff4d4f;"></i>
-                <div class="portfolio-overlay">
-                  <div class="portfolio-info">
-                    <span class="project-category">Iniciação Científica</span>
-                    <h4>Percepção Multimodal - Veículos Autônomos</h4>
-                  </div>
-                </div>
-              </div>
-              <div class="portfolio-meta">
-                <div class="project-tags">
-                  <span class="tag">CARLA</span>
-                  <span class="tag">ROS 2</span>
-                  <span class="tag">Computer Vision</span>
-                </div>
-                <div class="project-year">USP</div>
-              </div>
-              <p class="mt-3" style="font-size: 0.9rem; color:#ccc;">Uso de detectores de quinas (FAST, Harris) sobre mapas de profundidade gerados por DAv2/Depth Pro em imagens de drones, criando uma percepção mais apurada para o simulador.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-digital">
-            <div class="portfolio-card">
-              <div class="portfolio-image-container" style="background:#1c1c1c; display:flex; align-items:center; justify-content:center;">
-                <i class="bi bi-cpu" style="font-size: 5rem; color: #ff4d4f;"></i>
-                <div class="portfolio-overlay">
-                  <div class="portfolio-info">
-                    <span class="project-category">Corvus AI</span>
-                    <h4>Detecção de Imagens Geradas por IA</h4>
-                  </div>
-                </div>
-              </div>
-              <div class="portfolio-meta">
-                <div class="project-tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">Machine Learning</span>
-                </div>
-                <div class="project-year">MVP</div>
-              </div>
-              <p class="mt-3" style="font-size: 0.9rem; color:#ccc;">Liderança de uma equipe para entrega rápida de um MVP solicitado pela USP, utilizando redes neurais para classificar imagens como reais ou geradas por inteligência artificial.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-    </section><section id="contact" class="contact section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Contato</span>
-        <h2>Entre em Contato</h2>
-      </div>
+        <h2>Sobre Mim</h2>
+        <p>Aluno do 5º período de Engenharia de Computação na USP São Carlos. Faço Iniciação Científica no Laboratório de Robótica Móvel (LRM) sob orientação do Prof. Fernando Santos Osório, com foco em percepção para veículos autônomos.</p>
+      </div><!-- End Section Title -->
 
       <div class="container">
 
         <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4">
+            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-8 content">
+            <h2>Pesquisador em Iniciação Científica & Estudante de Engenharia</h2>
+            <p class="fst-italic py-3">
+              Trabalho na interseção entre visão computacional, sensoriamento 3D e aprendizado profundo aplicado a veículos inteligentes.
+            </p>
+            <div class="row">
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Curso:</strong> <span>Engenharia de Computação</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Instituição:</strong> <span>ICMC/EESC - USP São Carlos</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Período:</strong> <span>5º semestre</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Cidade:</strong> <span>São Carlos, SP</span></li>
+                </ul>
+              </div>
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Laboratório:</strong> <span>LRM - Robótica Móvel</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Orientador:</strong> <span>Prof. Fernando S. Osório</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>felipefmaia@usp.br</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Status:</strong> <span>IC em andamento</span></li>
+                </ul>
+              </div>
+            </div>
+            <p class="py-3">
+              Atualmente estou redigindo um artigo a ser submetido ao Congresso Brasileiro de Automática (CBA), sobre fusão de informações 2D-3D para detecção de pontos de interesse em cenas urbanas simuladas no CARLA, combinando estimativa monocular de profundidade com nuvens de pontos densas de LiDAR.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-emoji-smile"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Semestres cursados</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-journal-richtext"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="1" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Artigo em redação</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-headset"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Frames de dataset CARLA</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="bi bi-award"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Áreas de pesquisa ativas</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Habilidades</h2>
+        <p>Tecnologias e ferramentas que utilizo no dia a dia da graduação e da pesquisa.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row skills-content skills-animation">
 
           <div class="col-lg-6">
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-geo-alt"></i>
+
+            <div class="progress">
+              <span class="skill"><span>Python</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>OpenCV / Visão Computacional</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>PyTorch</span> <i class="val">70%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>CARLA Simulator</span> <i class="val">75%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+          </div>
+
+          <div class="col-lg-6">
+
+            <div class="progress">
+              <span class="skill"><span>C / C++</span> <i class="val">75%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Linux / Bash</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Git / GitHub</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>LaTeX</span> <i class="val">70%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Currículo</h2>
+        <p>Trajetória acadêmica e atividades de pesquisa.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+            <h3 class="resume-title">Resumo</h3>
+
+            <div class="resume-item pb-0">
+              <h4>Felipe Freitas Maia</h4>
+              <p><em>Estudante de Engenharia de Computação com interesse em percepção robótica, visão computacional 3D e fusão sensorial. Atualmente pesquisando combinação de imagens RGB, mapas de profundidade monoculares e nuvens de pontos LiDAR para detecção de pontos de interesse.</em></p>
+              <ul>
+                <li>São Carlos, SP - Brasil</li>
+                <li>felipefmaia@usp.br</li>
+              </ul>
+            </div><!-- Edn Resume Item -->
+
+            <h3 class="resume-title">Formação Acadêmica</h3>
+            <div class="resume-item">
+              <h4>Engenharia de Computação</h4>
+              <h5>2023 - presente</h5>
+              <p><em>Universidade de São Paulo (ICMC/EESC) - Campus São Carlos</em></p>
+              <p>Cursando o 5º período. Disciplinas em destaque: Eletrônica Analógica (amplificadores BJT, modelos π-híbrido e T), Estruturas de Dados, Algoritmos, Sistemas Digitais, Cálculo e Álgebra Linear.</p>
+            </div><!-- Edn Resume Item -->
+
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+            <h3 class="resume-title">Pesquisa</h3>
+            <div class="resume-item">
+              <h4>Iniciação Científica</h4>
+              <h5>Em andamento</h5>
+              <p><em>Laboratório de Robótica Móvel (LRM) - ICMC/USP</em></p>
+              <p><em>Orientador: Prof. Dr. Fernando Santos Osório</em></p>
+              <ul>
+                <li>Linhas: veículos autônomos, visão computacional, sensores inteligentes e fusão sensorial.</li>
+                <li>Investigação do uso de mapas de profundidade (Depth Pro, Depth Anything V2) para qualificar a detecção de cantos por Shi-Tomasi, Harris e FAST.</li>
+                <li>Validação de cantos 2D usando informação 3D de LiDAR via algoritmos baseados em descontinuidade de profundidade (jump-edges) e curvatura local inspirada no LOAM (crease-edges).</li>
+                <li>Construção de dataset sincronizado no simulador CARLA 0.9.16 (RGB + profundidade ground truth + LiDAR de 512 feixes).</li>
+              </ul>
+            </div><!-- Edn Resume Item -->
+
+            <h3 class="resume-title">Produção em andamento</h3>
+            <div class="resume-item">
+              <h4>Artigo - Congresso Brasileiro de Automática (CBA)</h4>
+              <h5>2026</h5>
+              <p><em>Em fase de redação</em></p>
+              <p>Proposta de pipeline para correspondência entre informação 2D de câmera monocular e informação 3D de LiDAR denso, utilizando detector de cantos como gerador de candidatos e validadores baseados em geometria 3D.</p>
+            </div><!-- Edn Resume Item -->
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Resume Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Projetos</h2>
+        <p>Trabalhos da graduação e da pesquisa.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">Todos</li>
+            <li data-filter=".filter-pesquisa">Pesquisa</li>
+            <li data-filter=".filter-graduacao">Graduação</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-pesquisa">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Detecção de cantos com profundidade</h4>
+                  <p>Análise do impacto de mapas de profundidade gerados por Depth Pro e Depth Anything V2 sobre detectores clássicos (Shi-Tomasi, Harris, FAST).</p>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-pesquisa">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Validador de cantos 3D via LiDAR</h4>
+                  <p>Pipeline em que cantos 2D detectados em imagem são reprojetados para a nuvem de pontos e validados por dois critérios: jump-edges e crease-edges (inspirado no LOAM).</p>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-pesquisa">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Dataset sincronizado no CARLA</h4>
+                  <p>100 frames coletados com câmera RGB, câmera de profundidade ground truth e LiDAR de 512 feixes co-localizados em CARLA 0.9.16.</p>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-graduacao">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Amplificador Emissor Comum</h4>
+                  <p>Projeto de amplificador BJT em configuração emissor comum, com solução iterativa de equações acopladas sob restrições de impedância de saída e saturação.</p>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Áreas de Interesse</h2>
+        <p>Tópicos com os quais venho trabalhando na graduação e na IC.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-camera-video"></i></div>
+              <h4 class="title"><a href="#" class="stretched-link">Visão Computacional</a></h4>
+              <p class="description">Detecção de cantos, descritores de características e estimativa monocular de profundidade.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-broadcast"></i></div>
+              <h4 class="title"><a href="#" class="stretched-link">Sensores e Fusão Sensorial</a></h4>
+              <p class="description">Integração entre câmera monocular e LiDAR denso para enriquecimento da percepção em veículos.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-cpu"></i></div>
+              <h4 class="title"><a href="#" class="stretched-link">Veículos Autônomos</a></h4>
+              <p class="description">Percepção, simulação no CARLA e investigação de pipelines aplicáveis a veículos inteligentes.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-diagram-3"></i></div>
+              <h4 class="title"><a href="#" class="stretched-link">Aprendizado Profundo</a></h4>
+              <p class="description">Modelos de estimativa de profundidade (Depth Pro, Depth Anything V2) aplicados a tarefas de percepção.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-cpu-fill"></i></div>
+              <h4 class="title"><a href="#" class="stretched-link">Eletrônica Analógica</a></h4>
+              <p class="description">Análise e projeto de amplificadores BJT em pequenos sinais (modelos π-híbrido e T).</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-code-slash"></i></div>
+              <h4 class="title"><a href="#" class="stretched-link">Programação Científica</a></h4>
+              <p class="description">Python, NumPy, OpenCV, PyTorch e Open3D para pesquisa reprodutível em percepção.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contato</h2>
+        <p>Para discussão acadêmica, colaborações em pesquisa ou oportunidades.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6">
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
               <div>
                 <h3>Localização</h3>
-                <p>São Carlos, SP - Brasil (Universidade de São Paulo)</p>
+                <p>São Carlos, SP - Brasil</p>
               </div>
-            </div>
+            </div><!-- End Info Item -->
 
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-envelope"></i>
-              </div>
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-mortarboard flex-shrink-0"></i>
               <div>
-                <h3>Email Institucional</h3>
-                <p>felipe.maia@usp.br</p>
+                <h3>Instituição</h3>
+                <p>ICMC/EESC - USP São Carlos</p>
               </div>
-            </div>
-            
-            <div class="text-center mt-4">
-                <a href="mailto:felipe.maia@usp.br" style="background: #ff4d4f; color: #fff; padding: 15px 40px; border-radius: 8px; font-weight: bold; display: inline-block;">Enviar um E-mail</a>
-            </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email</h3>
+                <p>felipefmaia@usp.br</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-github flex-shrink-0"></i>
+              <div>
+                <h3>GitHub</h3>
+                <p>github.com/FelipeFMaia</p>
+              </div>
+            </div><!-- End Info Item -->
 
           </div>
+
+          <div class="col-lg-6">
+            <form action="contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Seu Nome" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Seu Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Assunto" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Mensagem" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Carregando</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Mensagem enviada. Obrigado!</div>
+
+                  <button type="submit">Enviar</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
 
         </div>
 
       </div>
 
-    </section></main>
+    </section><!-- /Contact Section -->
 
-  <footer id="footer" class="footer">
+  </main>
 
-    <div class="container footer-top">
-      <div class="row gy-4 justify-content-center text-center">
-        <div class="col-lg-5 col-md-12 footer-about">
-          <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-            <span class="sitename">Felipe Maia</span>
-          </a>
-          <div class="social-links d-flex mt-4 justify-content-center">
-            <a href="https://github.com/felipe-freitas-maia" target="_blank"><i class="bi bi-github"></i></a>
-            <a href="https://linkedin.com/in/felipe-freitas-maia" target="_blank"><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container">
+      <div class="copyright">
+        <span>Copyright</span> <strong class="px-1 sitename">Felipe Freitas Maia</strong> <span>Todos os direitos reservados</span>
       </div>
-    </div>
-
-    <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">Felipe Maia</strong> <span>Todos os Direitos Reservados</span></p>
       <div class="credits">
-        Template base por <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        Template original: <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
     </div>
-
   </footer>
 
+  <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
+  <!-- Preloader -->
   <div id="preloader"></div>
 
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <!-- Vendor JS Files -->
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/php-email-form/validate.js"></script>
+  <script src="vendor/aos/aos.js"></script>
+  <script src="vendor/typed.js/typed.umd.js"></script>
+  <script src="vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="vendor/swiper/swiper-bundle.min.js"></script>
 
-  <script src="assets/js/main.js"></script>
+  <!-- Main JS File -->
+  <script src="js/main.js"></script>
 
 </body>
 
